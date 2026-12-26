@@ -21,7 +21,8 @@ public class WalletTest {
             new MoMoWallet("Test User", "12345", "1111");
         } catch (IllegalArgumentException e) {
             System.out.println("Caught: " + e.getMessage());
-        }
+        }        System.out.println("Transactions: Ama " + ama.getTransactionCount()
+                + ", Kofi " + kofi.getTransactionCount());
 
         System.out.println(ama);
         System.out.println(kofi);
